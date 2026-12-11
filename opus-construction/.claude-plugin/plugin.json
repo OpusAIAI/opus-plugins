@@ -1,0 +1,9 @@
+{
+  "name": "opus-construction",
+  "version": "1.0.0",
+  "description": "Win more Florida public work: projects of $1M+ before they are advertised, design and inspection contracts coming up or ending, and the materials each job needs with approved plants nearby. Powered by Opus Data.",
+  "author": { "name": "OpusAI", "email": "support@opusaiai.com", "url": "https://opusaiai.com/data" },
+  "homepage": "https://opusaiai.com/data",
+  "license": "Proprietary",
+  "keywords": ["construction", "bids", "florida", "public works", "materials"]
+}

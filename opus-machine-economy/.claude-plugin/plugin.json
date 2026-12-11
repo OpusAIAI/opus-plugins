@@ -1,0 +1,9 @@
+{
+  "name": "opus-machine-economy",
+  "version": "1.0.0",
+  "description": "Know where the machine economy is moving: live Aave and Morpho lending rates, risk terms, liquidations and bad debt, and verified payments in the x402 agent-payment market, all read from chain state. Powered by Opus Intelligence.",
+  "author": { "name": "OpusAI", "email": "support@opusaiai.com", "url": "https://opusaiai.com/intelligence" },
+  "homepage": "https://opusaiai.com/intelligence",
+  "license": "Proprietary",
+  "keywords": ["defi", "lending", "aave", "morpho", "liquidations", "agents", "x402"]
+}

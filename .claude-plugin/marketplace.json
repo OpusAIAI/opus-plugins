@@ -1,0 +1,10 @@
+{
+  "name": "opus",
+  "owner": { "name": "OpusAI", "email": "support@opusaiai.com" },
+  "metadata": { "description": "Opus Data and Opus Intelligence plugins: public-records and on-chain data, ready-made workflows per market." },
+  "plugins": [
+    { "name": "opus-construction", "source": "./opus-construction", "description": "Florida public construction projects ($1M+) before bid, design and inspection contracts, and the materials each job needs.", "version": "1.0.0", "category": "productivity", "keywords": ["construction", "bids", "florida", "public works", "materials"] },
+    { "name": "opus-real-estate", "source": "./opus-real-estate", "description": "Florida new home communities 12-24 months before the first homes, builder track records and CDD diligence.", "version": "1.0.0", "category": "productivity", "keywords": ["real estate", "homebuilders", "land", "florida", "cdd", "new communities"] },
+    { "name": "opus-machine-economy", "source": "./opus-machine-economy", "description": "Live Aave and Morpho lending rates, liquidations and risk terms, and who is paying whom in the x402 agent-payment market.", "version": "1.0.0", "category": "productivity", "keywords": ["defi", "lending", "aave", "morpho", "agents", "x402"] }
+  ]
+}

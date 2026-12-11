@@ -1,0 +1,9 @@
+{
+  "name": "opus-real-estate",
+  "version": "1.0.0",
+  "description": "See Florida's new home communities 12-24 months before the first homes: site permits, builder, size and district, builder track records and CDD diligence. For homebuilders, land brokers, ISPs and bulk-service providers. Powered by Opus Data.",
+  "author": { "name": "OpusAI", "email": "support@opusaiai.com", "url": "https://opusaiai.com/data" },
+  "homepage": "https://opusaiai.com/data",
+  "license": "Proprietary",
+  "keywords": ["real estate", "homebuilders", "land", "florida", "cdd", "new communities"]
+}
