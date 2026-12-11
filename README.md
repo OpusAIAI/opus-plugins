@@ -2,7 +2,7 @@
 
 Install in Claude Code:
 
-    /plugin marketplace add OWNER/opus-plugins
+    /plugin marketplace add OpusAIAI/opus-plugins
     /plugin install opus-construction@opus
     /plugin install opus-real-estate@opus
     /plugin install opus-machine-economy@opus
